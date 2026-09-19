@@ -59,17 +59,6 @@
     ],
     "webpages": [
         {
-            "association": "ES",
-            "time": "14:15",
-            "isTime24H": true,
-            "urls": [],
-            "state": {
-                "color": "red",
-                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
-                "url": "https://www.rojadirectastream.me/"
-            }
-        },
-        {
             "association": "PE",
             "time": "18:00",
             "isTime24H": true,
@@ -174,6 +163,17 @@
         },
         {
             "association": "ES",
+            "time": "14:15",
+            "isTime24H": true,
+            "urls": [],
+            "state": {
+                "color": "red",
+                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
+                "url": "https://www.rojadirectastream.me/"
+            }
+        },
+        {
+            "association": "ES",
             "time": "16:30",
             "isTime24H": true,
             "urls": [],
@@ -212,7 +212,7 @@
             "state": {
                 "color": "red",
                 "message": "Failed to load webpage on our server with status: 429 from:",
-                "url": "https://42f826e51ac250e4a5b483f5c4fe03e0.dynproclaim.net/e/lav8zxiujqmrv"
+                "url": "https://assetrage.net/e/lav8zxiujqmrv"
             }
         },
         {
@@ -233,7 +233,7 @@
             "state": {
                 "color": "red",
                 "message": "Failed to load webpage on our server with status: 429 from:",
-                "url": "https://42f826e51ac250e4a5b483f5c4fe03e0.dynproclaim.net/e/22lzmpqd9ecsy"
+                "url": "https://assetrage.net/e/22lzmpqd9ecsy"
             }
         },
         {
@@ -355,153 +355,6 @@
                 "https://tarjetaroja.store/espn.php",
                 "https://rodrixtv.site/tv/espn.html",
                 "https://elcanaldeportivo.org/espn4.php"
-            ],
-            "state": {
-                "color": "green",
-                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
-                "url": "https://arizonaplay.club/"
-            }
-        },
-        {
-            "association": "IT",
-            "leagueId": "seria_a_italia",
-            "leagueDisplay": "Seria <wbr>A <wbr>Italia",
-            "sportingEventId": "as_roma_vs_inter_milan",
-            "sportingEventDisplay": "Roma <wbr><span class='w3-opacity'>vs</span> <wbr>Inter",
-            "streamId": "elcanaldeportivo.org",
-            "streamDisplay": "elcanaldeportivo.<wbr>org",
-            "time": "16:00",
-            "isTime24H": true,
-            "urls": [
-                "https://pirlotv.food/canal-18.php",
-                "https://rodrixtv.site/tv/canal18.html",
-                "https://elcanaldeportivo.org/espnhd.php"
-            ],
-            "state": {
-                "color": "green",
-                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
-                "url": "https://arizonaplay.club/"
-            }
-        },
-        {
-            "association": "IT",
-            "leagueId": "seria_a_italia",
-            "leagueDisplay": "Seria <wbr>A <wbr>Italia",
-            "sportingEventId": "venezia_vs_lazio_roma",
-            "sportingEventDisplay": "Venezia <wbr><span class='w3-opacity'>vs</span> <wbr>Lazio",
-            "streamId": "elcanaldeportivo.org",
-            "streamDisplay": "elcanaldeportivo.<wbr>org",
-            "time": "18:45",
-            "isTime24H": true,
-            "urls": [
-                "https://pirlotv.food/canal-18.php",
-                "https://rodrixtv.site/tv/canal18.html",
-                "https://elcanaldeportivo.org/espnhd.php"
-            ],
-            "state": {
-                "color": "green",
-                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
-                "url": "https://arizonaplay.club/"
-            }
-        },
-        {
-            "association": "EN",
-            "leagueId": "premier_league",
-            "leagueDisplay": "Premier <wbr>League",
-            "sportingEventId": "brighton_vs_arsenal",
-            "sportingEventDisplay": "Brighton <wbr><span class='w3-opacity'>vs</span> <wbr>Arsenal",
-            "streamId": "elcanaldeportivo.org",
-            "streamDisplay": "elcanaldeportivo.<wbr>org",
-            "time": "14:00",
-            "isTime24H": true,
-            "urls": [
-                "https://pirlotv.food/canal-41.php",
-                "https://rodrixtv.site/tv/canal41.html",
-                "https://elcanaldeportivo.org/espnhd.php"
-            ],
-            "state": {
-                "color": "green",
-                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
-                "url": "https://arizonaplay.club/"
-            }
-        },
-        {
-            "association": "FR",
-            "leagueId": "ligue_1_francia",
-            "leagueDisplay": "Ligue <wbr>1 <wbr>Francia",
-            "sportingEventId": "angers_vs_troyes",
-            "sportingEventDisplay": "Angers <wbr><span class='w3-opacity'>vs</span> <wbr>Troyes",
-            "streamId": "elcanaldeportivo.org",
-            "streamDisplay": "elcanaldeportivo.<wbr>org",
-            "time": "18:45",
-            "isTime24H": true,
-            "urls": [
-                "https://pirlotv.food/canal-41.php",
-                "https://rodrixtv.site/tv/canal41.html",
-                "https://elcanaldeportivo.org/espnhd.php"
-            ],
-            "state": {
-                "color": "green",
-                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
-                "url": "https://arizonaplay.club/"
-            }
-        },
-        {
-            "association": "FR",
-            "leagueId": "ligue_1_francia",
-            "leagueDisplay": "Ligue <wbr>1 <wbr>Francia",
-            "sportingEventId": "le_mans_vs_lorient",
-            "sportingEventDisplay": "Le <wbr>Mans <wbr><span class='w3-opacity'>vs</span> <wbr>Lorient",
-            "streamId": "elcanaldeportivo.org",
-            "streamDisplay": "elcanaldeportivo.<wbr>org",
-            "time": "18:45",
-            "isTime24H": true,
-            "urls": [
-                "https://pirlotv.food/canal-41.php",
-                "https://rodrixtv.site/tv/canal41.html",
-                "https://elcanaldeportivo.org/espnhd.php"
-            ],
-            "state": {
-                "color": "green",
-                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
-                "url": "https://arizonaplay.club/"
-            }
-        },
-        {
-            "association": "FR",
-            "leagueId": "ligue_1_francia",
-            "leagueDisplay": "Ligue <wbr>1 <wbr>Francia",
-            "sportingEventId": "olympique_lyon_vs_stade_rennais",
-            "sportingEventDisplay": "Lyon <wbr><span class='w3-opacity'>vs</span> <wbr>Stade <wbr>Rennais",
-            "streamId": "elcanaldeportivo.org",
-            "streamDisplay": "elcanaldeportivo.<wbr>org",
-            "time": "18:45",
-            "isTime24H": true,
-            "urls": [
-                "https://pirlotv.food/canal-41.php",
-                "https://rodrixtv.site/tv/canal41.html",
-                "https://elcanaldeportivo.org/espnhd.php"
-            ],
-            "state": {
-                "color": "green",
-                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
-                "url": "https://arizonaplay.club/"
-            }
-        },
-        {
-            "association": "FR",
-            "leagueId": "ligue_1_francia",
-            "leagueDisplay": "Ligue <wbr>1 <wbr>Francia",
-            "sportingEventId": "toulouse_vs_le_havre",
-            "sportingEventDisplay": "Toulouse <wbr><span class='w3-opacity'>vs</span> <wbr>Le <wbr>Havre",
-            "streamId": "elcanaldeportivo.org",
-            "streamDisplay": "elcanaldeportivo.<wbr>org",
-            "time": "18:45",
-            "isTime24H": true,
-            "urls": [
-                "https://pirlotv.food/canal-41.php",
-                "https://rodrixtv.site/tv/canal41.html",
-                "https://elcanaldeportivo.org/espnhd.php"
             ],
             "state": {
                 "color": "green",
@@ -681,11 +534,11 @@
             "association": "ES",
             "leagueId": "laliga_ea_sports",
             "leagueDisplay": "LaLiga <wbr>EA <wbr>Sports",
-            "sportingEventId": "athletic_club_vs_alaves",
-            "sportingEventDisplay": "Athletic <wbr>Club <wbr><span class='w3-opacity'>vs</span> <wbr>Alavés",
+            "sportingEventId": "osasuna_vs_rayo_vallecano",
+            "sportingEventDisplay": "Osasuna <wbr><span class='w3-opacity'>vs</span> <wbr>Rayo <wbr>Vallecano",
             "streamId": "footunder.xyz",
             "streamDisplay": "footunder.<wbr>xyz",
-            "time": "14:15",
+            "time": "12:00",
             "isTime24H": true,
             "urls": [
                 "https://tarjetarojatv.biz/play/espn-deportes.php",
@@ -702,11 +555,11 @@
             "association": "ES",
             "leagueId": "laliga_ea_sports",
             "leagueDisplay": "LaLiga <wbr>EA <wbr>Sports",
-            "sportingEventId": "osasuna_vs_rayo_vallecano",
-            "sportingEventDisplay": "Osasuna <wbr><span class='w3-opacity'>vs</span> <wbr>Rayo <wbr>Vallecano",
+            "sportingEventId": "athletic_club_vs_alaves",
+            "sportingEventDisplay": "Athletic <wbr>Club <wbr><span class='w3-opacity'>vs</span> <wbr>Alavés",
             "streamId": "footunder.xyz",
             "streamDisplay": "footunder.<wbr>xyz",
-            "time": "12:00",
+            "time": "14:15",
             "isTime24H": true,
             "urls": [
                 "https://tarjetarojatv.biz/play/espn-deportes.php",
@@ -930,6 +783,167 @@
             }
         },
         {
+            "association": "IT",
+            "leagueId": "seria_a_italia",
+            "leagueDisplay": "Seria <wbr>A <wbr>Italia",
+            "sportingEventId": "as_roma_vs_inter_milan",
+            "sportingEventDisplay": "Roma <wbr><span class='w3-opacity'>vs</span> <wbr>Inter",
+            "streamId": "in-stream.click",
+            "streamDisplay": "in-stream.<wbr>click",
+            "time": "16:00",
+            "isTime24H": true,
+            "urls": [
+                "https://pirlotv.food/canal-18.php",
+                "https://rodrixtv.site/tv/canal18.html",
+                "https://elcanaldeportivo.org/espnhd.php",
+                "https://in-stream.click/canal.php?stream=E1"
+            ],
+            "state": {
+                "color": "yellow",
+                "message": "Failed to load webpage due to a predefined timeout on our server from:",
+                "url": "https://in-stream.click/canal.php?stream=E1",
+                "error": "Navigation timeout of 7000 ms exceeded"
+            }
+        },
+        {
+            "association": "IT",
+            "leagueId": "seria_a_italia",
+            "leagueDisplay": "Seria <wbr>A <wbr>Italia",
+            "sportingEventId": "venezia_vs_lazio_roma",
+            "sportingEventDisplay": "Venezia <wbr><span class='w3-opacity'>vs</span> <wbr>Lazio",
+            "streamId": "in-stream.click",
+            "streamDisplay": "in-stream.<wbr>click",
+            "time": "18:45",
+            "isTime24H": true,
+            "urls": [
+                "https://pirlotv.food/canal-18.php",
+                "https://rodrixtv.site/tv/canal18.html",
+                "https://elcanaldeportivo.org/espnhd.php",
+                "https://in-stream.click/canal.php?stream=E1"
+            ],
+            "state": {
+                "color": "yellow",
+                "message": "Failed to load webpage due to a predefined timeout on our server from:",
+                "url": "https://in-stream.click/canal.php?stream=E1",
+                "error": "Navigation timeout of 7000 ms exceeded"
+            }
+        },
+        {
+            "association": "EN",
+            "leagueId": "premier_league",
+            "leagueDisplay": "Premier <wbr>League",
+            "sportingEventId": "brighton_vs_arsenal",
+            "sportingEventDisplay": "Brighton <wbr><span class='w3-opacity'>vs</span> <wbr>Arsenal",
+            "streamId": "in-stream.click",
+            "streamDisplay": "in-stream.<wbr>click",
+            "time": "14:00",
+            "isTime24H": true,
+            "urls": [
+                "https://pirlotv.food/canal-41.php",
+                "https://rodrixtv.site/tv/canal41.html",
+                "https://elcanaldeportivo.org/espnhd.php",
+                "https://in-stream.click/canal.php?stream=E1"
+            ],
+            "state": {
+                "color": "yellow",
+                "message": "Failed to load webpage due to a predefined timeout on our server from:",
+                "url": "https://in-stream.click/canal.php?stream=E1",
+                "error": "Navigation timeout of 7000 ms exceeded"
+            }
+        },
+        {
+            "association": "FR",
+            "leagueId": "ligue_1_francia",
+            "leagueDisplay": "Ligue <wbr>1 <wbr>Francia",
+            "sportingEventId": "angers_vs_troyes",
+            "sportingEventDisplay": "Angers <wbr><span class='w3-opacity'>vs</span> <wbr>Troyes",
+            "streamId": "in-stream.click",
+            "streamDisplay": "in-stream.<wbr>click",
+            "time": "18:45",
+            "isTime24H": true,
+            "urls": [
+                "https://pirlotv.food/canal-41.php",
+                "https://rodrixtv.site/tv/canal41.html",
+                "https://elcanaldeportivo.org/espnhd.php",
+                "https://in-stream.click/canal.php?stream=E1"
+            ],
+            "state": {
+                "color": "yellow",
+                "message": "Failed to load webpage due to a predefined timeout on our server from:",
+                "url": "https://in-stream.click/canal.php?stream=E1",
+                "error": "Navigation timeout of 7000 ms exceeded"
+            }
+        },
+        {
+            "association": "FR",
+            "leagueId": "ligue_1_francia",
+            "leagueDisplay": "Ligue <wbr>1 <wbr>Francia",
+            "sportingEventId": "le_mans_vs_lorient",
+            "sportingEventDisplay": "Le <wbr>Mans <wbr><span class='w3-opacity'>vs</span> <wbr>Lorient",
+            "streamId": "in-stream.click",
+            "streamDisplay": "in-stream.<wbr>click",
+            "time": "18:45",
+            "isTime24H": true,
+            "urls": [
+                "https://pirlotv.food/canal-41.php",
+                "https://rodrixtv.site/tv/canal41.html",
+                "https://elcanaldeportivo.org/espnhd.php",
+                "https://in-stream.click/canal.php?stream=E1"
+            ],
+            "state": {
+                "color": "yellow",
+                "message": "Failed to load webpage due to a predefined timeout on our server from:",
+                "url": "https://in-stream.click/canal.php?stream=E1",
+                "error": "Navigation timeout of 7000 ms exceeded"
+            }
+        },
+        {
+            "association": "FR",
+            "leagueId": "ligue_1_francia",
+            "leagueDisplay": "Ligue <wbr>1 <wbr>Francia",
+            "sportingEventId": "olympique_lyon_vs_stade_rennais",
+            "sportingEventDisplay": "Lyon <wbr><span class='w3-opacity'>vs</span> <wbr>Stade <wbr>Rennais",
+            "streamId": "in-stream.click",
+            "streamDisplay": "in-stream.<wbr>click",
+            "time": "18:45",
+            "isTime24H": true,
+            "urls": [
+                "https://pirlotv.food/canal-41.php",
+                "https://rodrixtv.site/tv/canal41.html",
+                "https://elcanaldeportivo.org/espnhd.php",
+                "https://in-stream.click/canal.php?stream=E1"
+            ],
+            "state": {
+                "color": "yellow",
+                "message": "Failed to load webpage due to a predefined timeout on our server from:",
+                "url": "https://in-stream.click/canal.php?stream=E1",
+                "error": "Navigation timeout of 7000 ms exceeded"
+            }
+        },
+        {
+            "association": "FR",
+            "leagueId": "ligue_1_francia",
+            "leagueDisplay": "Ligue <wbr>1 <wbr>Francia",
+            "sportingEventId": "toulouse_vs_le_havre",
+            "sportingEventDisplay": "Toulouse <wbr><span class='w3-opacity'>vs</span> <wbr>Le <wbr>Havre",
+            "streamId": "in-stream.click",
+            "streamDisplay": "in-stream.<wbr>click",
+            "time": "18:45",
+            "isTime24H": true,
+            "urls": [
+                "https://pirlotv.food/canal-41.php",
+                "https://rodrixtv.site/tv/canal41.html",
+                "https://elcanaldeportivo.org/espnhd.php",
+                "https://in-stream.click/canal.php?stream=E1"
+            ],
+            "state": {
+                "color": "yellow",
+                "message": "Failed to load webpage due to a predefined timeout on our server from:",
+                "url": "https://in-stream.click/canal.php?stream=E1",
+                "error": "Navigation timeout of 7000 ms exceeded"
+            }
+        },
+        {
             "association": "",
             "leagueId": "serie_a",
             "leagueDisplay": "Serie <wbr>A",
@@ -1050,8 +1064,8 @@
                 "https://la18hd.su/vivo/canales.php?stream=hypermotion1"
             ],
             "state": {
-                "color": "green",
-                "message": "Successfully found streaming on our server from:",
+                "color": "red",
+                "message": "Failed to find streaming in network events of master playlists or manifests on our server from:",
                 "url": "https://la18hd.su/vivo/canales.php?stream=hypermotion1"
             }
         },
@@ -1071,8 +1085,8 @@
                 "https://la18hd.su/vivo/canales.php?stream=hypermotion2"
             ],
             "state": {
-                "color": "red",
-                "message": "Failed to find streaming in webpage performance entries on our server from:",
+                "color": "green",
+                "message": "Successfully found streaming on our server from:",
                 "url": "https://la18hd.su/vivo/canales.php?stream=hypermotion2"
             }
         },
@@ -1134,8 +1148,8 @@
                 "https://la18hd.su/vivo/canales.php?stream=universo"
             ],
             "state": {
-                "color": "red",
-                "message": "Failed to find streaming in webpage performance entries on our server from:",
+                "color": "green",
+                "message": "Successfully found streaming on our server from:",
                 "url": "https://la18hd.su/vivo/canales.php?stream=universo"
             }
         },
@@ -3575,11 +3589,11 @@
             "association": "ES",
             "leagueId": "laliga_ea_sports",
             "leagueDisplay": "LaLiga <wbr>EA <wbr>Sports",
-            "sportingEventId": "athletic_club_vs_alaves",
-            "sportingEventDisplay": "Athletic <wbr>Club <wbr><span class='w3-opacity'>vs</span> <wbr>Alavés",
+            "sportingEventId": "osasuna_vs_rayo_vallecano",
+            "sportingEventDisplay": "Osasuna <wbr><span class='w3-opacity'>vs</span> <wbr>Rayo <wbr>Vallecano",
             "streamId": "streamxhd.com",
             "streamDisplay": "streamxhd.<wbr>com",
-            "time": "14:15",
+            "time": "12:00",
             "isTime24H": true,
             "urls": [
                 "https://tarjetarojatv.biz/play/bein-liga.php",
@@ -3596,11 +3610,11 @@
             "association": "ES",
             "leagueId": "laliga_ea_sports",
             "leagueDisplay": "LaLiga <wbr>EA <wbr>Sports",
-            "sportingEventId": "osasuna_vs_rayo_vallecano",
-            "sportingEventDisplay": "Osasuna <wbr><span class='w3-opacity'>vs</span> <wbr>Rayo <wbr>Vallecano",
+            "sportingEventId": "athletic_club_vs_alaves",
+            "sportingEventDisplay": "Athletic <wbr>Club <wbr><span class='w3-opacity'>vs</span> <wbr>Alavés",
             "streamId": "streamxhd.com",
             "streamDisplay": "streamxhd.<wbr>com",
-            "time": "12:00",
+            "time": "14:15",
             "isTime24H": true,
             "urls": [
                 "https://tarjetarojatv.biz/play/bein-liga.php",
@@ -3659,11 +3673,11 @@
             "association": "ES",
             "leagueId": "laliga_ea_sports",
             "leagueDisplay": "LaLiga <wbr>EA <wbr>Sports",
-            "sportingEventId": "athletic_club_vs_alaves",
-            "sportingEventDisplay": "Athletic <wbr>Club <wbr><span class='w3-opacity'>vs</span> <wbr>Alavés",
+            "sportingEventId": "osasuna_vs_rayo_vallecano",
+            "sportingEventDisplay": "Osasuna <wbr><span class='w3-opacity'>vs</span> <wbr>Rayo <wbr>Vallecano",
             "streamId": "streamxhd.com",
             "streamDisplay": "streamxhd.<wbr>com",
-            "time": "14:15",
+            "time": "12:00",
             "isTime24H": true,
             "urls": [
                 "https://tarjetarojatv.biz/play/dazn-liga.php",
@@ -3680,11 +3694,11 @@
             "association": "ES",
             "leagueId": "laliga_ea_sports",
             "leagueDisplay": "LaLiga <wbr>EA <wbr>Sports",
-            "sportingEventId": "osasuna_vs_rayo_vallecano",
-            "sportingEventDisplay": "Osasuna <wbr><span class='w3-opacity'>vs</span> <wbr>Rayo <wbr>Vallecano",
+            "sportingEventId": "athletic_club_vs_alaves",
+            "sportingEventDisplay": "Athletic <wbr>Club <wbr><span class='w3-opacity'>vs</span> <wbr>Alavés",
             "streamId": "streamxhd.com",
             "streamDisplay": "streamxhd.<wbr>com",
-            "time": "12:00",
+            "time": "14:15",
             "isTime24H": true,
             "urls": [
                 "https://tarjetarojatv.biz/play/dazn-liga.php",
@@ -3743,11 +3757,11 @@
             "association": "ES",
             "leagueId": "laliga_ea_sports",
             "leagueDisplay": "LaLiga <wbr>EA <wbr>Sports",
-            "sportingEventId": "athletic_club_vs_alaves",
-            "sportingEventDisplay": "Athletic <wbr>Club <wbr><span class='w3-opacity'>vs</span> <wbr>Alavés",
+            "sportingEventId": "osasuna_vs_rayo_vallecano",
+            "sportingEventDisplay": "Osasuna <wbr><span class='w3-opacity'>vs</span> <wbr>Rayo <wbr>Vallecano",
             "streamId": "streamxhd.com",
             "streamDisplay": "streamxhd.<wbr>com",
-            "time": "14:15",
+            "time": "12:00",
             "isTime24H": true,
             "urls": [
                 "https://tarjetarojatv.biz/play/la-liga.php",
@@ -3764,11 +3778,11 @@
             "association": "ES",
             "leagueId": "laliga_ea_sports",
             "leagueDisplay": "LaLiga <wbr>EA <wbr>Sports",
-            "sportingEventId": "osasuna_vs_rayo_vallecano",
-            "sportingEventDisplay": "Osasuna <wbr><span class='w3-opacity'>vs</span> <wbr>Rayo <wbr>Vallecano",
+            "sportingEventId": "athletic_club_vs_alaves",
+            "sportingEventDisplay": "Athletic <wbr>Club <wbr><span class='w3-opacity'>vs</span> <wbr>Alavés",
             "streamId": "streamxhd.com",
             "streamDisplay": "streamxhd.<wbr>com",
-            "time": "12:00",
+            "time": "14:15",
             "isTime24H": true,
             "urls": [
                 "https://tarjetarojatv.biz/play/la-liga.php",
@@ -4081,18 +4095,17 @@
             "leagueDisplay": "Copa <wbr>Intercontinental <wbr>Sub-20",
             "sportingEventId": "real_madrid_vs_santiago_wanderers",
             "sportingEventDisplay": "Real <wbr>Madrid <wbr><span class='w3-opacity'>vs</span> <wbr>Santiago <wbr>Wanderers",
-            "streamId": "tiroalblanco.sbs",
-            "streamDisplay": "tiroalblanco.<wbr>sbs",
+            "streamId": "tarjetarojatv.biz",
+            "streamDisplay": "tarjetarojatv.<wbr>biz",
             "time": "10:30",
             "isTime24H": true,
             "urls": [
-                "https://tarjetarojatv.biz/play/disney-1.php",
-                "https://tiroalblanco.sbs/reproductor/disney1.php?width=700&height=438"
+                "https://tarjetarojatv.biz/play/disney-1.php"
             ],
             "state": {
                 "color": "yellow",
                 "message": "Failed to load webpage due to a predefined timeout on our server from:",
-                "url": "https://tiroalblanco.sbs/reproductor/disney1.php?width=700&height=438",
+                "url": "https://tarjetarojatv.biz/play/disney-1.php",
                 "error": "Navigation timeout of 7000 ms exceeded"
             }
         },
@@ -4102,18 +4115,17 @@
             "leagueDisplay": "Fútbol <wbr>Libre",
             "sportingEventId": "tottenham_vs_aston_villa",
             "sportingEventDisplay": "Tottenham <wbr><span class='w3-opacity'>vs</span> <wbr>Aston <wbr>Villa",
-            "streamId": "tiroalblanco.sbs",
-            "streamDisplay": "tiroalblanco.<wbr>sbs",
+            "streamId": "tarjetarojatv.biz",
+            "streamDisplay": "tarjetarojatv.<wbr>biz",
             "time": "11:30",
             "isTime24H": true,
             "urls": [
-                "https://tarjetarojatv.biz/play/disney-2.php",
-                "https://tiroalblanco.sbs/reproductor/disney2.php?width=700&height=438"
+                "https://tarjetarojatv.biz/play/disney-2.php"
             ],
             "state": {
                 "color": "yellow",
                 "message": "Failed to load webpage due to a predefined timeout on our server from:",
-                "url": "https://tiroalblanco.sbs/reproductor/disney2.php?width=700&height=438",
+                "url": "https://tarjetarojatv.biz/play/disney-2.php",
                 "error": "Navigation timeout of 7000 ms exceeded"
             }
         },
@@ -4123,18 +4135,17 @@
             "leagueDisplay": "Copa <wbr>Intercontinental <wbr>Sub-20",
             "sportingEventId": "real_madrid_vs_santiago_wanderers",
             "sportingEventDisplay": "Real <wbr>Madrid <wbr><span class='w3-opacity'>vs</span> <wbr>Santiago <wbr>Wanderers",
-            "streamId": "tiroalblanco.sbs",
-            "streamDisplay": "tiroalblanco.<wbr>sbs",
+            "streamId": "tarjetarojatv.biz",
+            "streamDisplay": "tarjetarojatv.<wbr>biz",
             "time": "10:30",
             "isTime24H": true,
             "urls": [
-                "https://tarjetarojatv.biz/play/tnt-sports-premium.php",
-                "https://tiroalblanco.sbs/reproductor/tntpremium.php?width=700&height=438"
+                "https://tarjetarojatv.biz/play/tnt-sports-premium.php"
             ],
             "state": {
                 "color": "yellow",
                 "message": "Failed to load webpage due to a predefined timeout on our server from:",
-                "url": "https://tiroalblanco.sbs/reproductor/tntpremium.php?width=700&height=438",
+                "url": "https://tarjetarojatv.biz/play/tnt-sports-premium.php",
                 "error": "Navigation timeout of 7000 ms exceeded"
             }
         },
@@ -4156,7 +4167,7 @@
             "state": {
                 "color": "red",
                 "message": "Failed to load webpage on our server with status: 429 from:",
-                "url": "https://42f826e51ac250e4a5b483f5c4fe03e0.dynproclaim.net/e/w099e7wt4fgil"
+                "url": "https://b62863407bd43fb311bc8d33b497bc23.dynproclaim.net/e/w099e7wt4fgil"
             }
         },
         {
@@ -4238,9 +4249,9 @@
                 "https://w6.sportsonliine.click/channels/hd/hd7.php"
             ],
             "state": {
-                "color": "red",
-                "message": "Failed to load webpage on our server with status: 429 from:",
-                "url": "https://42f826e51ac250e4a5b483f5c4fe03e0.dynproclaim.net/e/hojj5tr3k9c33"
+                "color": "green",
+                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
+                "url": "https://xstream.to/"
             }
         },
         {
@@ -4259,9 +4270,9 @@
                 "https://w6.sportsonliine.click/channels/hd/hd7.php"
             ],
             "state": {
-                "color": "red",
-                "message": "Failed to load webpage on our server with status: 429 from:",
-                "url": "https://42f826e51ac250e4a5b483f5c4fe03e0.dynproclaim.net/e/hojj5tr3k9c33"
+                "color": "green",
+                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
+                "url": "https://xstream.to/"
             }
         },
         {
@@ -4280,9 +4291,9 @@
                 "https://w6.sportsonliine.click/channels/hd/hd7.php"
             ],
             "state": {
-                "color": "red",
-                "message": "Failed to load webpage on our server with status: 429 from:",
-                "url": "https://42f826e51ac250e4a5b483f5c4fe03e0.dynproclaim.net/e/hojj5tr3k9c33"
+                "color": "green",
+                "message": "Failed to find either an iframe, a video element, or a div with id 'player' on our server from:",
+                "url": "https://xstream.to/"
             }
         },
         {
