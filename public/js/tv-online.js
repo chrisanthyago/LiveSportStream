@@ -42,7 +42,8 @@ const webpages = [];
 })();
 
 /**
- * Loads the HTML content for the sporting events, leagues, and streams sections based on the data in the `webpages` array. It filters and sorts the data to create unique lists of sporting events, leagues, and streams, and then calls `loadHTMLBySectionItems` to generate the corresponding HTML elements for each section. The function also includes error handling to catch and log any issues that arise during the loading of HTML content.
+ * Loads and processes HTML content based on the specified section of the webpage. This function takes a section parameter, which can be "sportingEvent", "league", or "stream", and generates the corresponding HTML content by filtering, mapping, and sorting the `webpages` array. It uses different initial values, callback functions, predicate functions, and comparison functions depending on the section being processed. The generated HTML content is then inserted into the appropriate container in the DOM for display. The function also includes error handling to ensure that any issues during the processing are logged to the console for debugging purposes.
+ * @param {string} section - The section of the webpage to load, which can be "sportingEvent", "league", or "stream". This parameter determines how the HTML content will be generated and displayed based on the specific section of the webpage being processed.
  */
 function loadHTMLBySection(section) {
     let initialValue, callbackfn, predicateFn, compareFn;
@@ -58,8 +59,8 @@ function loadHTMLBySection(section) {
         predicateFn = item => item;
         compareFn = (a, b) =>
             a.display.time.localeCompare(b.display.time) ||
-            a.display.sportingEvent.localeCompare(b.display.sportingEvent) ||
-            a.display.league.localeCompare(b.display.league);
+            a.display.league.localeCompare(b.display.league ||
+            a.display.sportingEvent.localeCompare(b.display.sportingEvent));
     } else if (section === "league") {
         initialValue = { association: "", league: "" };
         callbackfn = (acc, webpage) => {
@@ -106,9 +107,9 @@ function loadHTMLBySection(section) {
 }
 
 /**
- * Generates and loads the HTML content for a specific section (sporting events, leagues, or streams) based on the unique items provided in the `sectionItems` array. It creates navigation links for each item in the section and corresponding content sections that display the relevant channels and options for each item. The function also includes event listeners for user interactions, such as clicking on navigation links or channel options, to dynamically update the displayed content. Error handling is included to catch and log any issues that arise during the generation and loading of HTML content.
- * @param {string} section - The section for which to load the HTML content (e.g., "sportingEvents", "leagues", "streams").
- * @param {string[]} sectionItems - An array of unique items corresponding to the specified section (e.g., unique sporting events, leagues, or streams) to generate the HTML content for each item in the section.
+ * Generates and appends HTML elements for a specific section (sporting events, leagues, or streams) based on the provided section items. It creates navigation links and corresponding content sections for each unique item in the specified section, allowing users to interact with the content through clickable elements. The function also sets up event listeners to handle user interactions, such as displaying channels associated with a selected item.
+ * @param {string} section - The name of the section to load (e.g., "sportingEvents", "leagues", or "streams"), which is used to identify the corresponding HTML elements and generate the appropriate content.
+ * @param {string[]} sectionItems - An array of unique items for the specified section, each containing an ID, display information, and associated webpages.
  */
 function loadHTMLBySectionItems(section, sectionItems) {
     const divNavSection = document.querySelector(`div#menu>a.btn-menu-section[href='#${section}']`).nextElementSibling;
@@ -260,11 +261,11 @@ function onclickMenuItemBySectionItem(section, sectionItem) {
 }
 
 /**
- * Appends spans to a given `<h3>` element based on the specified section and section item. The function creates and appends different spans to the `<h3>` element to provide additional information and functionality related to the section item, such as displaying the number of available channels or the time of a sporting event. The content and styling of the appended spans are customized based on the type of section item being represented, allowing users to quickly understand the context and details of the section item at a glance.
- * @param {HTMLHeadingElement} h3 - The `<h3>` element to which the spans will be appended. This element serves as the container for the spans that provide additional information and functionality related to the section item, such as displaying the number of available channels or the time of a sporting event.
- * @param {string} section - The section type (e.g., "sportingEvent", "league", "stream") that indicates the context of the section item and determines the specific information that will be displayed in the appended spans. This parameter is used to customize the content and styling of the spans based on the type of section item being represented.
- * @param {string} sectionItemDisplay - The specific item within the section (e.g., a sporting event name, league name, or stream hostname) that corresponds to the `<h3>` element. This parameter is used to retrieve relevant information about the section item, such as the number of available channels or the time of a sporting event, which will be displayed in the appended spans to provide users with additional context and details about the section item.
- * @param {string} numWebpages - The number of webpages (as a string) associated with the section item, which is used to determine the content of the spans that will be appended to the `<h3>` element. This parameter helps to provide users with information about how many channels or options are available for the specific section item, enhancing the user experience by giving them a quick overview of the available content related to that item.
+ * Appends dynamically created `<span>` elements to a given `<h3>` element based on the provided section type, section item display name, and number of available webpages. The function generates and appends spans that provide additional information and context about the section item, such as its display name and the number of associated webpages or channels. This allows users to quickly understand the content and context of the section item at a glance, enhancing the user experience when navigating through different sections and items in the application.
+ * @param {HTMLHeadingElement} h3 - The `<h3>` element to which the spans will be appended. This parameter represents the heading element that serves as the title or label for a specific section item, and the function will dynamically create and append spans to this element to provide additional information and context about the section item.
+ * @param {string} section - The section type (e.g., "sportingEvent", "league", "stream") that indicates which section item the `<h3>` element represents. This parameter is used to determine the specific context and content of the appended spans, allowing the function to customize the information displayed based on the type of section item being represented.
+ * @param {string} sectionItemDisplay - The display name or label of the section item that will be used in the content of the appended spans. This parameter allows the function to dynamically generate and customize the content of the spans based on the specific section item being represented, providing users with relevant information about the section item at a glance.
+ * @param {string} numWebpages - The number of available webpages or channels associated with the section item, which will be displayed in one of the appended spans. This parameter allows the function to dynamically generate and customize the content of the spans based on the number of available options for the section item, providing users with relevant information about the section item at a glance.
  */
 function appendSpansToH3BySectionItem(h3, section, sectionItemDisplay, numWebpages) {
     const channels = numWebpages === "1" ? "channel" : "channels";
@@ -409,7 +410,12 @@ function changeOptionByChannel(a, index) {
  * @param {string} index - The index of the option to switch to for all channels, which can be a specific number (as a string) representing the option index, or special values like "prev", "next", "load", or "stop" to indicate navigating to the previous or next option, reloading the current option, or stopping all channels, respectively. This parameter is used to determine how to update the iframes' sources and the styling of the option buttons for all channels based on the user's interaction with the option controls.
  */
 function changeOptionsBySectionItem(a, index) {
-    const divButtonsBySectionItem = a.parentElement.parentElement;
+    let divButtonsBySectionItem;
+    if (!a.classList.contains('w3-round')) {
+        divButtonsBySectionItem = a.parentElement.parentElement;
+    } else {
+        divButtonsBySectionItem = a.parentElement.previousElementSibling;
+    }
     const buttons = Array.from(divButtonsBySectionItem.querySelectorAll("a[title^='Options ']"));
     const indexCurrent = buttons.findIndex(item => item.classList.contains("w3-lime"));
     if (indexCurrent !== -1 || /^\d+$/.test(index)) {
