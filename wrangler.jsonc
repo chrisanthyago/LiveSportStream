@@ -1,20 +1,21 @@
 {
-    "$schema": "https://unpkg.com/wrangler/config-schema.json",
+    "$schema": "https://unpkg.com/wrangler@4.135.0/config-schema.json",
     "name": "livesportstream",
     "main": "./src/index.js",
-    "compatibility_date": "2026-08-08",
 
-    // Publish configuration for the worker
+    // Worker configuration
     "workers_dev": true,
     "preview_urls": true,
 
+    // Deployment configuration for the worker
     "assets": {
         "directory": "./public",
         "binding": "ASSETS",
-        // If true, the worker will be deployed before the assets are uploaded
+        // If true, the worker will run the worker code before serving the assets
         "run_worker_first": true
     },
 
+    // Runtime variables for the worker (Production)
     "vars": {
         // The tasks that the worker will perform, which can be "cron" for scheduled tasks or "cloudrun" for triggering a Cloud Run service
         // The tasks must be specified using the schedule times plus the delay
@@ -32,6 +33,7 @@
         "CLOUD_RUN_ENDPOINT": "https://service-on-cloud-run.a.run.app/api/trigger"
     },
 
+    // Bindings for the worker (Production)
     "kv_namespaces": [
         // The binding name for the KV namespace, which can be used in the worker code to access the KV store
         {
@@ -40,28 +42,67 @@
         }
     ],
 
+    // Observability configuration for the worker (Production)
+    "observability": {
+        "enabled": false,
+        "logs": {
+            "enabled": true,
+            "head_sampling_rate": 1,
+            "persist": true,
+            "invocation_logs": true
+        }
+    },
+
+    // Runtime configuration for the worker (Production)
+    "compatibility_date": "2026-12-05",
+    "placement": {
+      "mode": "smart"
+    },
+
+    // Preview configuration for the worker
+    "previews": {
+        // Runtime variables for the worker (Preview)
+        "vars": {
+            "SCHEDULED_CRONS": "12:00 14:00 16:00 18:00 20:00 22:00 00:00 02:00 04:00",
+            "CRONS_DELAY": "5",
+            "CRONS_INTERVAL": "30",
+            "CLOUDFLARE_KV_KEY_CRON": "times",
+            "CLOUDFLARE_KV_KEY_CSP": "origins",
+            "CLOUD_RUN_ENDPOINT": "https://service-on-cloud-run.a.run.app/api/trigger"
+        },
+
+        // Bindings for the worker (Preview)
+        "kv_namespaces": [
+            {
+                "binding": "KEY_VALUE",
+                "id": "8912b1b9d90a4f698caa9632a28b2998"
+            }
+        ],
+
+        // Observability configuration for the worker (Preview)
+        "observability": {
+            "enabled": false,
+            "logs": {
+                "enabled": true,
+                "head_sampling_rate": 1,
+                "persist": true,
+                "invocation_logs": true
+            }
+        },
+
+        // Runtime configuration for the worker (Preview)
+        "compatibility_date": "2026-12-05",
+        "placement": {
+          "mode": "smart"
+        }
+    },
+
+    // Cron triggers for the worker (Production only)
     "triggers": {
         // The cron schedule for the worker, in the format of "minute hour day-of-month month day-of-week"
         // The cron schedule must be a interval of CRONS_INTERVAL minutes, and the worker will be triggered at the specified times
         "crons": [
             "25,55 * * * *"
         ]
-    },
-
-    // The observability configuration for the worker, which can be used to enable or disable logging and tracing
-    "observability": {
-        "enabled": false,
-        "head_sampling_rate": 1,
-        "logs": {
-            "enabled": true,
-            "head_sampling_rate": 1,
-            "persist": true,
-            "invocation_logs": true
-        },
-        "traces": {
-            "enabled": false,
-            "persist": true,
-            "head_sampling_rate": 1
-        }
     }
 }
