@@ -55,9 +55,6 @@
 
     // Runtime configuration for the worker (Production)
     "compatibility_date": "2026-12-05",
-    "placement": {
-      "mode": "smart"
-    },
 
     // Preview configuration for the worker
     "previews": {
@@ -91,10 +88,7 @@
         },
 
         // Runtime configuration for the worker (Preview)
-        "compatibility_date": "2026-12-05",
-        "placement": {
-          "mode": "smart"
-        }
+        "compatibility_date": "2026-12-05"
     },
 
     // Cron triggers for the worker (Production only)

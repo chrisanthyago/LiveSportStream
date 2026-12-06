@@ -566,7 +566,7 @@ async function sendMessage(event) {
 }
 
 ////////////////////////////////////////////////////////////////
-// Start scripts to events of HTML elements on tv-online.html //
+// Start scripts to events of HTML elements on index.html //
 
 document.getElementById("btnMenu").addEventListener("click", () => w3_toggleDisplaySideBar());
 document.querySelector("div#menu>a.btn-menu-home").addEventListener("click", () => w3_toggleDisplaySideBar());
@@ -578,7 +578,7 @@ document.querySelector("div#modalContact>div.w3-modal-content>div.w3-container>f
 document.querySelector("div#modalChannel>a.w3-display-left").addEventListener("click", () => changeChannel("prev"));
 document.querySelector("div#modalChannel>a.w3-display-right").addEventListener("click", () => changeChannel("next"));
 
-// End scripts to events of HTML elements on tv-online.html //
+// End scripts to events of HTML elements on index.html //
 //////////////////////////////////////////////////////////////
 
 ////////////////////////////

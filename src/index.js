@@ -3,12 +3,6 @@ export default {
     async fetch(request, env) {
         const url = new URL(request.url);
 
-        // Redirect root path to /tv-online
-        if (url.pathname === '/') {
-            url.pathname = '/tv-online';
-            return Response.redirect(url.toString(), 301);
-        }
-
         if (url.pathname === '/send/message' && request.method === 'POST') {
             try {
                 const appsScriptEndpoint = env.APPS_SCRIPT_ENDPOINT;
